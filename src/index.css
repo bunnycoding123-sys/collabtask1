@@ -1,0 +1,166 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CollabTask Design System - Production Grade Color Palette */
+
+@layer base {
+  :root {
+    /* CollabTask Brand Colors */
+    --background: 212 20% 98%;
+    --foreground: 218 84% 7%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 218 84% 7%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 218 84% 7%;
+
+    /* Primary: Indigo 600 (#4F46E5) for CTAs, highlights */
+    --primary: 243 75% 59%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 243 75% 70%;
+    --primary-muted: 243 35% 92%;
+
+    /* Secondary: Orange 500 (#F97316) for accents, warnings */
+    --secondary: 24 95% 53%;
+    --secondary-foreground: 0 0% 98%;
+    --secondary-glow: 24 95% 63%;
+    --secondary-muted: 24 45% 92%;
+
+    /* Neutral system */
+    --muted: 210 13% 95%;
+    --muted-foreground: 218 11% 44%;
+
+    --accent: 210 13% 95%;
+    --accent-foreground: 218 84% 7%;
+
+    /* Status colors */
+    --success: 159 64% 40%;
+    --success-foreground: 0 0% 98%;
+    --warning: 43 96% 56%;
+    --warning-foreground: 0 0% 0%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --info: 221 83% 53%;
+    --info-foreground: 0 0% 98%;
+
+    /* Priority colors for tasks */
+    --priority-low: 159 64% 40%;
+    --priority-medium: 43 96% 56%;
+    --priority-high: 24 95% 53%;
+    --priority-critical: 0 84% 60%;
+
+    /* Border and input styles */
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 243 75% 59%;
+
+    --radius: 1rem;
+
+    /* Gradients for beautiful backgrounds */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-secondary: linear-gradient(135deg, hsl(var(--secondary)), hsl(var(--secondary-glow)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
+    --gradient-card: linear-gradient(180deg, hsl(var(--card)), hsl(var(--muted)));
+
+    /* Shadows for depth */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.04);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.10);
+    --shadow-glow: 0 0 40px hsl(var(--primary) / 0.2);
+
+    /* Animation durations */
+    --transition-fast: 150ms;
+    --transition-normal: 250ms;
+    --transition-slow: 350ms;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Mode - Clean dark backgrounds */
+    --background: 218 84% 7%;
+    --foreground: 212 20% 98%;
+
+    --card: 224 21% 12%;
+    --card-foreground: 212 20% 98%;
+
+    --popover: 224 21% 12%;
+    --popover-foreground: 212 20% 98%;
+
+    --primary: 243 75% 65%;
+    --primary-foreground: 0 0% 0%;
+    --primary-glow: 243 75% 75%;
+    --primary-muted: 243 20% 20%;
+
+    --secondary: 24 95% 58%;
+    --secondary-foreground: 0 0% 0%;
+    --secondary-glow: 24 95% 68%;
+    --secondary-muted: 24 20% 20%;
+
+    --muted: 224 15% 15%;
+    --muted-foreground: 218 15% 65%;
+
+    --accent: 224 15% 15%;
+    --accent-foreground: 212 20% 98%;
+
+    --success: 159 64% 45%;
+    --warning: 43 96% 61%;
+    --destructive: 0 84% 65%;
+    --info: 221 83% 58%;
+
+    --border: 224 15% 20%;
+    --input: 224 15% 20%;
+    --ring: 243 75% 65%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+@layer utilities {
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
